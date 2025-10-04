@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Light (day) theme -->
+    <style name="Base.Theme.Oving2" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/purple_700</item>
+    </style>
+    <style name="Theme.Oving2" parent="Base.Theme.Oving2" />
+
+    <!-- Toolbar style -->
+    <style name="Widget.Oving2.TopAppBar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/purple_700</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="android:theme">@style/ThemeOverlay.Material3.ActionBar</item>
+    </style>
+</resources>
