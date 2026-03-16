@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">oving7</string>
+    <string name="all_movies">Alle filmer</string>
+    <string name="all_directors">Alle regissører</string>
+    <string name="movies_by_director">Filmer av regissør</string>
+    <string name="actors_in_movie">Skuespillere i film</string>
+    <string name="settings">Innstillinger</string>
+    <string name="background_color">Bakgrunnsfarge</string>
+    <string name="background_color_key">background_color</string>
+    <string name="background_color_default">light_blue</string>
+    <string name="select_director">Velg regissør</string>
+    <string name="select_movie">Velg film</string>
+    <string name="back">Tilbake</string>
+
+    <string-array name="background_color_entries">
+        <item>Lys blå</item>
+        <item>Lys grønn</item>
+        <item>Lys rosa</item>
+        <item>Lys gul</item>
+    </string-array>
+
+    <string-array name="background_color_values">
+        <item>light_blue</item>
+        <item>light_green</item>
+        <item>light_pink</item>
+        <item>light_yellow</item>
+    </string-array>
+</resources>
